@@ -1,0 +1,10 @@
+### 1. JSON File를 DataFrame으로 로딩하기
+peopleDF = spark.read.json("/example/data/people.json") <br>
+peopleDF.show()
+
+### 2. DataFrame을 로딩하기
+peopleDF.registerTempTable("people")
+
+### 3. DataFrame을 로딩하기
+peopleDF = spark.read.json("/example/data/people.json") <br>
+peopleDF.show()
